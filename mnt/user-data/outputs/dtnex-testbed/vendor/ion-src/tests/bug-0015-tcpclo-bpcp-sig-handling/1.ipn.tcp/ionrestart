@@ -1,4 +1,0 @@
-#!/bin/bash
-ionadmin	amroc.restart.ionrc
-sleep 1
-bpadmin		amroc.restart.bprc

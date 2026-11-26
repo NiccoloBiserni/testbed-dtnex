@@ -1,0 +1,8 @@
+# Stato locale di Vagrant (contiene le chiavi private delle VM)
+.vagrant/
+
+# Sorgenti e binari locali: si popolano a mano, vedi vendor/README.md
+vendor/*
+!vendor/README.md
+
+*.retry

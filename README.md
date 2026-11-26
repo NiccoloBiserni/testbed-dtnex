@@ -1,7 +1,11 @@
 # Testbed DTNEX — Vagrant + Ansible
 
-Ambiente di test multi-nodo per [DTNEX](https://github.com/samograsic/ion-dtn-dtnex),
-il meccanismo di distribuzione automatica della topologia per reti DTN.
+Ambiente di test multi-nodo per [DTNEX v3](https://github.com/NiccoloBiserni/dtnex-redesign),
+il meccanismo di distribuzione automatica della topologia per reti DTN
+(versione originale: [samograsic/ion-dtn-dtnex](https://github.com/samograsic/ion-dtn-dtnex)).
+
+È il testbed usato per la validazione sperimentale della mia tesi triennale
+su DTNEX v3: catena di 4 nodi con ION 4.1.3 (`NODES=4 vagrant up`).
 
 Ogni VM ospita la propria istanza di ION e la propria istanza di DTNEX.
 Il numero di nodi è parametrizzabile e **l'avvio dei servizi è manuale**:

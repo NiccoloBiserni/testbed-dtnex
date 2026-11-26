@@ -46,7 +46,7 @@ ione_version: "ione-1.1.0"
 ion_repo:     "https://github.com/nasa-jpl/ION-DTN.git"
 ion_version:  "ion-open-source-4.1.3s"
 
-dtnex_repo:    "https://github.com/samograsic/ion-dtn-dtnex.git"
+dtnex_repo:    "https://github.com/NiccoloBiserni/dtnex-redesign.git"
 dtnex_version: "main"
 
 ion_make_jobs:    2

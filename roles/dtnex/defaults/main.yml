@@ -1,0 +1,10 @@
+---
+dtnex_source_mode:   local     # 'local' (vendor/) oppure 'git'
+dtnex_use_prebuilt:  true
+dtnex_force_rebuild: false
+
+dtnex_repo:    "https://github.com/NiccoloBiserni/dtnex-redesign.git"
+dtnex_version: "main"
+
+src_dir:    "/usr/local/src"
+vendor_dir: "/vagrant-vendor"
